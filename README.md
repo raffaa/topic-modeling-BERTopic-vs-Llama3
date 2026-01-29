@@ -2,6 +2,8 @@
 
 This project compares the performance of two topic modeling techniques—**BERTopic** and **Llama 3.2**—on two distinct datasets of scientific paper abstracts: one from **ArXiv** and one from **Scopus**.
 
+**Confidentiality Note:** The Scopus dataset and related scripts are omitted as they were privately provided by the professor. Due to privacy and proprietary restrictions, only the methodology and the arXiv implementation are public.
+
 ## Project Structure
 ├── arxiv_dataset.csv # API extracted <br> 
 ├── Scopus_Scimago_DEM.csv # Before preprocessing<br>
@@ -63,5 +65,6 @@ Run notebooks in this order:
 
 ## © License
 Educational use only — part of a university course project.
+
 
 University of Trento — Applied Natural Language Processing a.a. 2024-2025
